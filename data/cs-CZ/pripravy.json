@@ -1,0 +1,66 @@
+{
+  "id": "pripravy",
+  "number": "01",
+  "title": "Přípravy na založení univerzity",
+  "headerImage": "/points/pripravy/pripravy_main.jpg",
+  "components": [
+    {
+      "title": "",
+      "value": "<p>Vysokoškolské vzdělávání ve Zlíně? O tom se ve městě – tedy hlavně ve firmě Baťa – mluvilo už ve 30. letech 20. století. Po válce byly podobné snahy obnoveny a konečně na konci 50. let přinesly první výsledky. Pokud ale chceme mluvit o počátcích Univerzity Tomáše Bati, musíme se přesunout až do 90. let 20. století. Teprve návrat demokracie v&nbsp;naší zemi po roce 1989 umožnil, aby sny generací o samostatné zlínské vysoké škole došly naplnění.</p>\n<p>V&nbsp;tehdejší době byl děkanem Fakulty technologické ve Zlíně, která byla součástí brněnského Vysokého učení technického, prof. Petr Sáha. „Fakulta tenkrát otevírala nové obory, vznikaly nové katedry a v&nbsp;roce 1994 jsme získali oprávnění habilitovat docenty a provádět řízení ke jmenování profesorem,“ vzpomíná prof. Petr Sáha a pokračuje: „Do svého volebního programu pro druhé funkční období děkana fakulty jsem vytyčil cíl založit ve Zlíně univerzitu. Tím, že mě akademický senát do funkce zvolil, schválil zároveň i projekt vzniku univerzity.“</p>",
+      "type": "TEXTBLOCK"
+    },
+    {
+      "title": "",
+      "slides": [
+        {
+          "source": "/points/pripravy/1.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Světoznámý obuvník, po němž je pojmenována zlínská univerzita, Tomáš Baťa (1876-1932). Na snímku je se svým synem, Tomášem Baťou jr. (1914-2008), pozdějším kanadským podnikatelem a prvním předsedou Správní rady UTB.",
+          "thumbnail": "/points/pripravy/1__tumbnail.jpg"
+        }
+      ],
+      "type": "CAROUSELBLOCK"
+    },
+    {
+      "title": "Odloučení od VUT",
+      "value": "<p>Vznik vysoké školy samozřejmě představuje nejen spoustu práce, ale i řadu nezbytných administrativních a legislativních kroků. Prvním z&nbsp;nich bylo založení druhé fakulty. V&nbsp;roce 1995 tak vznikla Fakulta managementu a ekonomiky, jejímž sídlem se stala bývalá budova OV KSČ na Mostní ulici. O vznik fakulty se významně zasadil doc. PhDr. Alois Glogar, CSc., který ji v letech 1995-97 řídil jako děkan.</p>\n<p>Vyčlenění zlínské části VUT do nové instituce bylo schvalováno jako převod majetku, zaměstnanců, studentů, akreditací a veškeré legislativy z&nbsp;VUT Brno. Na přípravě vzniku UTB tak museli intenzivně pracovat ekonomové, personální, studijní, IT a další oddělení.  </p>\n<p>Samozřejmě bylo nutné vyřešit i název nové instituce. Zpočátku se uvažovalo o názvech jako například Valašská nebo Zlínská univerzita. Nakonec dal Tomáš Baťa jr. souhlas s pojmenováním univerzity po svém otci.   </p>",
+      "type": "TEXTBLOCK"
+    },
+    {
+      "title": "Snahy o vysokoškolské vzdělávání ve Zlíně",
+      "value": "<p>Nezbytnost kvalitního vzdělání si v&nbsp;době, kdy budoval obuvnické impérium, uvědomoval už Tomáš Baťa. Jak uvádí historik Zdeněk Pokluda v&nbsp;práci Vzdělávání a výzkum ve Zlíně – od Tomáše Bati po univerzitu, „… rozvíjel Baťa ve 20. - 30. letech na půdě firmy i města četné kontakty s&nbsp;vysokými školami a odbornými institucemi. Rozbíhal se výzkum…“. A dále píše o tom, že dokonce již v&nbsp;letech první světové války se snažil zprostředkovat městu přednášky vysokoškolských odborníků: „V létě a na podzim roku 1918, kdy stále ještě zuřila válka, se ve Zlíně konal cyklus univerzitních přednášek…“. V&nbsp;roce 1937 se potom Jan Antonín Baťa zmínil v&nbsp;novinách o připravované firemní „podnikatelské universitě“. O rok později získal šéf firmy čestný doktorát na brněnské technice.</p>",
+      "type": "TEXTBLOCK"
+    },
+    {
+      "title": "",
+      "slides": [
+        {
+          "source": "XVbIeASjOI4",
+          "type": "YOUTUBEBLOCK"
+        },
+        {
+          "source": "Pzbov7xMY3o",
+          "type": "YOUTUBEBLOCK"
+        },
+        {
+          "source": "/points/pripravy/1.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Světoznámý obuvník, po němž je pojmenována zlínská univerzita, Tomáš Baťa (1876-1932). Na snímku je se svým synem, Tomášem Baťou jr. (1914-2008), pozdějším kanadským podnikatelem a prvním předsedou Správní rady UTB.",
+          "thumbnail": "/points/pripravy/1__tumbnail.jpg"
+        },
+        {
+          "source": "/points/pripravy/2.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "UTB nevznikla „na zelené louce“. Nejstarší z jejích fakult, Fakulta technologická, má za sebou mnohaletou úspěšnou historii. Od roku 1969 byla součástí brněnského VUT, později se stala spolu s Fakultou managementu a ekonomiky základem pro vznik univerzity ve Zlíně.",
+          "thumbnail": "/points/pripravy/2__tumbnail.jpg"
+        }
+      ],
+      "type": "CAROUSELBLOCK"
+    },
+    {
+      "title": "Další zajímavosti",
+      "value": "<p>Období německé okupace, kdy byly zavřeny i existující české vysoké školy, samozřejmě vzniku vysokého učení ve Zlíně nepřálo, přesto se vedení firmy podle vzpomínky Jana Beránka začalo zabývat myšlenkou „po ukončení války uvažovat o zřízení vysokoškolského studia pro specializaci mechanická technologie obuvnické výroby“. Ihned po válce pak byl předložen návrh na zřízení Vysoké školy obchodní. Ani jednu z&nbsp;těchto snah se ovšem nepodařilo zrealizovat.</p>\n<p>Skutečné vysokoškolské studium ve Zlíně bylo zahájeno v&nbsp;roce <strong>1959</strong>. V&nbsp;tomto roce začal ve městě působit<strong> Pedagogický institut pro vzdělávání učitelů základních škol. </strong>Ve stejném roce pak byl ve Zlíně zřízen <strong>ateliér designu</strong> jako detašované pracoviště <strong>Vysoké školy uměleckoprůmyslové v&nbsp;Praze</strong>.</p>\n<p>V&nbsp;roce <strong>1960 </strong>pak došlo ve městě ke zřízení detašovaného pracoviště <strong>Slovenské vysoké školy technické</strong>. Studium vycházelo z&nbsp;tradice místního průmyslu – zdejší posluchači se totiž vzdělávali v&nbsp;oboru Mechanická technologie kožedělného, gumárenského a plastikářského průmyslu. V&nbsp;případě tohoto pracoviště už můžeme mluvit o přímém předchůdci dnešní UTB. O tři roky později bylo pracoviště převedeno <strong>k&nbsp;Vysokému učení technickému v&nbsp;Brně</strong>. V&nbsp;roce <strong>1969</strong> pak bylo přeměněno na <strong>Fakultu technologickou, </strong>která se o třicet let později stala základem dnešní <strong>Univerzity Tomáše Bati. </strong></p>",
+      "type": "TEXTBLOCK"
+    }
+  ]
+}

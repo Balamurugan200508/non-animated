@@ -1,0 +1,142 @@
+{
+  "id": "lcft",
+  "number": "02",
+  "title": "Fakulta technologická",
+  "headerImage": "/points/lcft/4.jpg",
+  "components": [
+    {
+      "title": "",
+      "value": "<p><strong>FT. Dvě písmena, za kterými se skrývá víc než jen název fakulty. Jsou to technologie, lidé a příběh, který se ve Zlíně píše už více než půl století.<br></strong>Sedmapadesát let je dost na to, mít pevné základy a bohaté zkušenosti – a zároveň ne tolik, aby fakulta ztratila otevřenost k novým nápadům a odvahu měnit věci, které už nefungují.</p>\n<p>Jak je možné, že je fakulta starší než samotná univerzita?  Odpověď leží ve Zlíně – tehdy ještě Gottwaldově – a v jeho silném průmyslovém zázemí. Už v 60. letech bylo jasné, že místní průmysl potřebuje vysokoškolsky vzdělané technology, a tak zde vzniklo detašované pracoviště <strong>Slovenské vysoké školy technické</strong> v Bratislavě, později začleněné pod VUT v Brně. Cesta ke vzniku samostatné fakulty ale nebyla jednoduchá. Návrh na její zřízení se opakovaně vracel na stoly ministerstva školství a vyžadoval roky trpělivosti a úsilí. Výsledek se dostavil <strong>15. dubna 1969</strong>, kdy oficiálním rozhodnutím vlády vznikla <strong>Fakulta technologická</strong> se sídlem ve Zlíně, jako součást VUT v Brně. </p>",
+      "type": "TEXTBLOCK"
+    },
+    {
+      "title": "",
+      "slides": [
+        {
+          "source": "O4UZfzCHff0",
+          "type": "YOUTUBEBLOCK"
+        },
+        {
+          "source": "fhCWBcaesCk",
+          "type": "YOUTUBEBLOCK"
+        },
+        {
+          "source": "1Ii_AKBjBe0",
+          "type": "YOUTUBEBLOCK"
+        },
+        {
+          "source": "uKfRzzqj4WM",
+          "type": "YOUTUBEBLOCK"
+        }
+      ],
+      "type": "CAROUSELBLOCK"
+    },
+    {
+      "title": "",
+      "value": "<p>První studijní obor – Technologie kůže, plastů a pryže – přesně odrážel potřeby regionu. Následovaly specializace zaměřené na obuvnictví, plasty a gumu. Postupně přibývaly další obory, právo obhajovat disertační práce, možnost habilitovat docenty a jmenovat profesory. V 90. letech se právě na Fakultě technologické zrodily základy dalších fakult a otevřela se cesta ke vzniku samostatné univerzity. <strong>Univerzita Tomáše Bati ve Zlíně </strong>oficiálně vznikla 1. ledna 2001 a FT se stala jedním z jejích pilířů.</p>\n<p><strong>Od prvních let existence Fakulty technologické se proměnilo téměř všechno.</strong> Budovy, laboratoře i technologie. Psací stroje a logaritmická pravítka nahradily ultratenké notebooky, špičkové analytické metody a prostředí, které odpovídá současným vysokým nárokům na výuku i výzkum. Co ale zůstává – a zůstane navždy – jsou lidé. Ti, kteří fakultu studují, tvoří a posouvají dál.</p>",
+      "type": "TEXTBLOCK"
+    },
+    {
+      "title": "Fakulta technologická dnes: praktická, laboratorní a lidská",
+      "value": "<p>Fakulta technologická je dnes moderní technická a chemická škola, která stojí na pevných základech přírodních věd. Na těchto základech staví studium i výzkum, které mají přímý vztah k reálnému světu. „Výsledky naší práce se promítají do věcí, se kterými se setkáváme každý den – v obalech, potravinách, autech, kosmetice, zdravotnictví nebo v tom, jak nakládáme s odpady. Zabýváme se tím, jak věci vyrábět, zlepšovat, recyklovat a dělat je bezpečnější a šetrnější k životnímu prostředí. Věda pro nás není vzdáleným experimentem, ale součástí každodenního fungování společnosti,“ vysvětluje děkan fakulty prof. Roman Čermák. </p>\n<p>Silnou a dlouhodobou doménou fakulty jsou <strong>polymery</strong>. Plasty, guma, kolagen a další makromolekulární materiály patří k oblastem, kterým se fakulta věnuje už desítky let. <strong>V polymerních vědách je nejúspěšnější vysokou školou v České republice,</strong> což potvrzuje kvalita výzkumu i vysoký počet odborných publikací. </p>\n<p>Dnes má fakulta osm ústavů, přibližně 1 800 studentů a široké spektrum oborů – od <strong>materiálových a technologických směrů přes potravinářství, gastronomii a výživu, životní prostředí, bioaktivní látky a polovodičové materiály až po strojírenství. Portfolio studijních programů se rozvíjí a proměňuje podle toho, </strong> jak se mění potřeby společnosti i praxe. Příkladem je nově akreditovaný studijní program <strong>Radiologická asistence</strong>, který rozšiřuje odborný záběr fakulty směrem ke zdravotnickým aplikacím moderních technologií.</p>\n<p>„Záleží nám ale i na lidském rozměru studia. Studenti pro nás nejsou anonymní čísla. Výuka probíhá v menších skupinách, je individuální a založená na osobním kontaktu. Snažíme se vytvářet prostředí, kde je normální ptát se, diskutovat, dělat chyby i hledat vlastní cestu. Patří sem i humor a obyčejná lidská komunikace – protože akademické prostředí nemusí být odtažité,“ popisuje dále děkan prof. Čermák. </p>",
+      "type": "TEXTBLOCK"
+    },
+    {
+      "title": "",
+      "slides": [
+        {
+          "source": "/points/lcft/1.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "V místech, kde dnes stojí Laboratorní centrum Fakulty technologické (budova U15), se dříve nacházel Baťák. Koupaliště, které tu kdysi bylo, bychom dnes ve Zlíně těžko hledali. Během Filmových žní v roce 1941 sem zavítala tehdejší herecká hvězda Adina Mandlová. Foto: Státní okresní archiv Zlín",
+          "thumbnail": "/points/lcft/1__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/2.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Fakulta technologická, která je nejstarší z fakult UTB, si v roce 2024 připomněla 55. výročí své existence. Oslavy zakončila největším „sletem“ absolventů v dějinách FT.",
+          "thumbnail": "/points/lcft/2__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/3.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Kvůli havarijnímu stavu statiky byla původní budova U1 zbourána. Dne 8. listopadu 2024 se uskutečnil slavnostní poklep na základní kámen nové budovy.",
+          "thumbnail": "/points/lcft/3__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/4.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Takto bude nová U1 vypadat – a vlastně už téměř vypadá. Výuka by v ní měla začít na jaře 2027.",
+          "thumbnail": "/points/lcft/4__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/5.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Fakulta technologická roste i po odborné stránce – v roce 2025 získal Jiří Navrátil se svým školitelem Michalem Rouchalem prestižní cenu Wernera von Siemense za první místo v kategorii „Nejlepší diplomová práce“.",
+          "thumbnail": "/points/lcft/5__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/6.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Na Fakultě technologické vznikají zajímavé projekty, jejichž výsledky vzbuzují zájem médií. Patří mezi ně projekt týmu profesora Petra Humpolíčka zaměřený na vývoj unikátního modelu lidského tenkého střeva, který může nahradit pokusy na zvířatech. Dalším je vývoj elastomeru odolného radiaci, oleji i extrémním teplotám pro zvýšení bezpečnosti jaderných elektráren, jehož hlavní řešitelkou je Simona Mrkvičková.",
+          "thumbnail": "/points/lcft/6__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/7.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Výraznou osobností fakulty je prof. Martin Zatloukal, který se už ve 32 letech stal nejmladším profesorem v ČR. Věnuje se reologii makromolekulárních látek, modelování toku polymerních tavenin a zpracování polymerů. Je držitelem řady ocenění a díky jeho iniciativě se na Fakultě technologické každé dva roky koná mezinárodní konference Novel Trends in Rheology, která už 20 let patří k významným odborným setkáním v oblasti reologie a polymerního inženýrství.",
+          "thumbnail": "/points/lcft/7__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/8.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Fakulta technologická je na UTB hlavním organizátorem Noci vědců (nově Noci vědy). Tato dnes již veřejnosti dobře známá celoevropská akce pro malé i velké milovníky vědy se těší velké oblibě a do jejího bohatého programu se zapojují všechny fakulty UTB. Návštěvníky čekají atraktivní pokusy, workshopy i přednášky.",
+          "thumbnail": "/points/lcft/8__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/9.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Fakulta technologická pořádá řadu aktivit pro všechny věkové skupiny – od Tajemné laboratoře pro nejmenší na Zlínském filmovém festivalu až po první zlínský vědecký festival Zažij vědu. Tento dvoudenní festival pro středoškoláky i širokou veřejnost nabízí více než dvacet tematických workshopů, kde si každý může na chvíli vyzkoušet roli vědce.",
+          "thumbnail": "/points/lcft/9__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/10.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Už více než deset let je FT místem setkávání vědců s veřejností při přednáškách a diskusích Science café – pod heslem „káva a věda zdarma“. Tato setkání nabízejí příležitost dozvědět se něco nového, pomáhají bourat bariéry mezi univerzitním a neakademickým prostředím a dávají vědcům prostor sdílet své poznatky s širší veřejností.",
+          "thumbnail": "/points/lcft/10__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/11.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Fakultu technologickou můžete dvakrát ročně navštívit během Dne otevřených dveří, kde zájemce o studium i jejich rodiče osobně provází děkan fakulty, profesor Roman Čermák. Akce by se však neobešla bez studentů, kteří představují své studijní programy a sdílejí vlastní zkušenosti.",
+          "thumbnail": "/points/lcft/11__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/12.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "Příjemné prostředí se snaží na fakultě vytvořit i pro 1800 studentů, bez kterých by se neobešla žádná akce. Aby se cítili na Fakultě technologické „jako doma“, konají se pro ně například snídaně s proděkany, kde mohou neformálně probírat své studijní i nestudijní záležitosti.",
+          "thumbnail": "/points/lcft/12__tumbnail.jpg"
+        },
+        {
+          "source": "/points/lcft/13.jpg",
+          "type": "IMAGEBLOCK",
+          "description": "V létě mohou studenti a studentky FT strávit čas v laboratoři na Letní stáži. Nejenže si zdokonalí své znalosti a získají cennou praxi, ale také si vydělají a postupně se mohou stát součástí vědeckého týmu.",
+          "thumbnail": "/points/lcft/13__tumbnail.jpg"
+        },
+        {
+          "source": "jVv95AhociE",
+          "type": "YOUTUBEBLOCK"
+        },
+        {
+          "source": "ZvJGxGrdA0Y",
+          "type": "YOUTUBEBLOCK"
+        }
+      ],
+      "type": "CAROUSELBLOCK"
+    },
+    {
+      "title": "Další zajímavosti",
+      "value": "<p><strong>Fakulta, která se pořád staví. Doslova.</strong></p>\n<p>Fakulta technologická se nikdy neuzavřela sama do sebe. Od svého vzniku se proměňuje spolu s tím, jak se mění technologie, společnost i nároky na vzdělávání a výzkum. Platí to pro studijní programy, výzkumná témata i způsob, jakým se na fakultě pracuje a studuje.</p>\n<p>Vedle moderní budovy Laboratorního centra U15 dnes fakulta vstupuje do další důležité etapy. Na místě původní historické budovy U1 <strong>vzniká nová budova Fakulty technologické</strong>. Ta nabídne moderní prostory pro výuku, laboratoře i společná setkávání a vytvoří důstojné zázemí pro další rozvoj fakulty v následujících letech.</p>\n<p>Fakulta technologická tak i po více než půl století zůstává místem, které stojí na pevných základech, ale dívá se dopředu. Místem, kde mají tradice smysl jen tehdy, když dávají prostor novým nápadům. </p>",
+      "type": "TEXTBLOCK"
+    }
+  ]
+}
